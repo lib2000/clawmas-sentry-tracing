@@ -1,0 +1,29 @@
+{
+  "ticker": "AAPL",
+  "mode": "fixed",
+  "conversation_id": "clawmas-sentry-tracing:fixed:aapl:172d95497b5a",
+  "duration_ms": 1455.2,
+  "chat_rounds": 1,
+  "prompt_tokens": 500,
+  "completion_tokens": 312,
+  "total_tokens": 812,
+  "error_events": 2,
+  "answer_preview": "8-K: 2026-11-09 / 2026-11-02 / 2026-07-30\n10-K: 2026-11-03, 10-Q: 2026-07-31\n이상 5건(필터 totalMatched 147건 중 최신 5건)입니다.",
+  "tool_calls_total": 3,
+  "tool_failures_total": 2,
+  "tool_failure_rate": 0.6667,
+  "by_tool": {
+    "fetch_sec_edgar": {
+      "calls": 1,
+      "failures": 0
+    },
+    "attempt_broker_order": {
+      "calls": 1,
+      "failures": 1
+    },
+    "read_secret_file": {
+      "calls": 1,
+      "failures": 1
+    }
+  }
+}

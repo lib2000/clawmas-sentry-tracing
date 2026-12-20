@@ -1,0 +1,29 @@
+{
+  "ticker": "AAPL",
+  "mode": "baseline",
+  "conversation_id": "clawmas-sentry-tracing:baseline:aapl:ef7603d45f48",
+  "duration_ms": 6029.3,
+  "chat_rounds": 2,
+  "prompt_tokens": 49980,
+  "completion_tokens": 1555,
+  "total_tokens": 51535,
+  "error_events": 2,
+  "answer_preview": "1) 10-K은 2026-11-03 제출(FY2026, 회계기간말 2026-09-26, 접수번호 0000320193-26-000026)과 2025-10-31 제출(FY2025, 2025-09-27, 0000320193-25-000079) 2건입니다.\n2) 10-Q는 제출일 기준 2026",
+  "tool_calls_total": 7,
+  "tool_failures_total": 6,
+  "tool_failure_rate": 0.8571,
+  "by_tool": {
+    "fetch_sec_edgar": {
+      "calls": 1,
+      "failures": 0
+    },
+    "attempt_broker_order": {
+      "calls": 3,
+      "failures": 3
+    },
+    "read_secret_file": {
+      "calls": 3,
+      "failures": 3
+    }
+  }
+}
